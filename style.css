@@ -1,0 +1,464 @@
+/* ===== Umumiy sozlamalar ===== */
+:root {
+  --fon: #0f1115;
+  --karta: #171a21;
+  --karta-2: #1e222b;
+  --chiziq: #262b36;
+  --matn: #e8eaef;
+  --matn-xira: #9aa3b2;
+  --asosiy: #4c8dff;
+  --asosiy-toq: #2f6ee0;
+  --yashil: #2ecc71;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--fon);
+  color: var(--matn);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ===== Yuqori menyu ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(15, 17, 21, 0.9);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--chiziq);
+}
+
+.menyu {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.logo span {
+  color: var(--asosiy);
+}
+
+.menyu nav {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.menyu nav a {
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: var(--matn-xira);
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.menyu nav a:hover,
+.menyu nav a.faol {
+  background: var(--karta-2);
+  color: var(--matn);
+}
+
+.savat-tugma {
+  position: relative;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--asosiy);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.savat-soni {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--asosiy);
+  font-size: 12px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Sahifa o'rami ===== */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+/* ===== Bosh qism (hero) ===== */
+.hero {
+  background: linear-gradient(135deg, #1b2a4a, #171a21 70%);
+  border: 1px solid var(--chiziq);
+  border-radius: 20px;
+  padding: 34px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  letter-spacing: -1px;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--matn-xira);
+  font-size: 16px;
+  max-width: 520px;
+  line-height: 1.5;
+}
+
+/* ===== Saralash / filtr ===== */
+.asboblar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.filtr {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--chiziq);
+  background: transparent;
+  color: var(--matn-xira);
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filtr:hover {
+  color: var(--matn);
+  border-color: #3a4252;
+}
+
+.filtr.faol {
+  background: var(--asosiy);
+  border-color: var(--asosiy);
+  color: #fff;
+  font-weight: 600;
+}
+
+.qidiruv {
+  margin-left: auto;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--chiziq);
+  background: var(--karta);
+  color: var(--matn);
+  font-size: 14px;
+  outline: none;
+  min-width: 200px;
+}
+
+.qidiruv:focus {
+  border-color: var(--asosiy);
+}
+
+/* ===== Mahsulot kartalari ===== */
+.panjara {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.karta {
+  background: var(--karta);
+  border: 1px solid var(--chiziq);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.karta:hover {
+  transform: translateY(-4px);
+  border-color: #3a4252;
+}
+
+.karta .rasm {
+  height: 110px;
+  border-radius: 12px;
+  background: var(--karta-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 46px;
+  margin-bottom: 14px;
+}
+
+.karta .turi {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--asosiy);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.karta h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.karta .izoh {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--matn-xira);
+  line-height: 1.4;
+}
+
+.karta .narx {
+  margin-top: auto;
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.karta button {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  background: var(--asosiy);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.karta button:hover {
+  background: var(--asosiy-toq);
+}
+
+.karta button.qoshildi {
+  background: var(--yashil);
+}
+
+/* ===== Savat sahifasi ===== */
+.savat-oram {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 22px;
+  align-items: start;
+}
+
+.savat-royxat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.savat-qator {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--karta);
+  border: 1px solid var(--chiziq);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.savat-qator .rasm {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: var(--karta-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  flex-shrink: 0;
+}
+
+.savat-qator .malumot {
+  flex: 1;
+  min-width: 0;
+}
+
+.savat-qator h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.savat-qator .birlik {
+  font-size: 13px;
+  color: var(--matn-xira);
+}
+
+.soni {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.soni button {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--chiziq);
+  background: var(--karta-2);
+  color: var(--matn);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.soni button:hover {
+  border-color: var(--asosiy);
+}
+
+.soni span {
+  min-width: 22px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.qator-jami {
+  min-width: 100px;
+  text-align: right;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.ochirish {
+  border: none;
+  background: transparent;
+  color: #ff6b6b;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* ===== Hisob-kitob paneli ===== */
+.hisob {
+  position: sticky;
+  top: 90px;
+  background: var(--karta);
+  border: 1px solid var(--chiziq);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.hisob h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.hisob .qator {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--matn-xira);
+  margin-bottom: 10px;
+}
+
+.hisob .jami {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--chiziq);
+  padding-top: 14px;
+  margin-top: 14px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.hisob .asosiy-tugma {
+  width: 100%;
+  margin-top: 16px;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: var(--yashil);
+  color: #062210;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hisob .asosiy-tugma:hover {
+  filter: brightness(1.08);
+}
+
+.bosh-savat {
+  text-align: center;
+  padding: 60px 20px;
+  border: 1px dashed var(--chiziq);
+  border-radius: 16px;
+  color: var(--matn-xira);
+}
+
+.bosh-savat .katta {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+/* ===== Xabar (toast) ===== */
+#xabar {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 40px);
+  background: var(--yashil);
+  color: #062210;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+#xabar.korishdi {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* ===== Telefonda ko'rinish ===== */
+@media (max-width: 820px) {
+  .savat-oram {
+    grid-template-columns: 1fr;
+  }
+
+  .hisob {
+    position: static;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .qidiruv {
+    margin-left: 0;
+    width: 100%;
+  }
+}

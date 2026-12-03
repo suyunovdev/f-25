@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MobiDo'kon — Telefonlar va aksessuarlar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Yuqori menyu: ikkala sahifada bir xil -->
+    <header>
+      <div class="menyu">
+        <div class="logo">Mobi<span>Do'kon</span></div>
+        <nav>
+          <a href="index.html" class="faol">Do'kon</a>
+          <a href="savat.html">Savat</a>
+        </nav>
+        <a href="savat.html" class="savat-tugma">🛒 Savat <span class="savat-soni">0</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Telefonlar va aksessuarlar</h1>
+        <p>
+          Eng yangi smartfonlar, quloqchinlar va quvvatlagichlar. Barcha mahsulotlarga
+          bepul yetkazib berish — bugun buyurtma bering!
+        </p>
+      </section>
+
+      <!-- Filtr va qidiruv -->
+      <div class="asboblar">
+        <button class="filtr faol" data-tur="hammasi">Hammasi</button>
+        <button class="filtr" data-tur="telefon">Telefonlar</button>
+        <button class="filtr" data-tur="aksessuar">Aksessuarlar</button>
+        <input id="qidiruv" class="qidiruv" type="text" placeholder="Mahsulot qidirish..." />
+      </div>
+
+      <!-- Mahsulot kartalari shu yerga JavaScript orqali chiqadi -->
+      <div class="panjara" id="panjara"></div>
+    </main>
+
+    <div id="xabar"></div>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
